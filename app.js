@@ -37,7 +37,7 @@ async function getCat() {
     const res = await fetch(API_URL);
     if (!res.ok) throw new Error("Failed to fetch cat");
     const data = await res.json();
-    const catUrl = data.data.url;
+    const catUrl = data.data.image;
 
     // Fetch cat fact
     fetchCatFact();
